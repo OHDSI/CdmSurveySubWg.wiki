@@ -1,4 +1,4 @@
-Welcome to the CdmSurveySubWg __CDM Survey Sub‐Working Group__ wiki!
+Welcome to the __CDM Survey Sub‐Working Group__ wiki!
 
 ## Mission Statement
 
