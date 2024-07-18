@@ -42,5 +42,5 @@ individuals to continue the development of CDM survey mapping resources.
 * Acquire financial and personnel support to carry out the CDM Survey Sub-Workgroup mission.
 
 ## Links:
-* [OKR Slides]([OKR Slides PDF](https://www.ohdsi.org/wp-content/uploads/2024/06/Survey-24.pdf)
+* [OKR Slides PDF](https://www.ohdsi.org/wp-content/uploads/2024/06/Survey-24.pdf)
 * [OKR Video]()
