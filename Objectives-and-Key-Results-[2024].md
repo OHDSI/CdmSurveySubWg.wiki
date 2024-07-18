@@ -1,4 +1,4 @@
-## Establish the CDM Survey Sub-Working Group 
+## 1. Establish the CDM Survey Sub-Working Group 
 
 #### Key Results:
 * Regular meetings held bi-weekly on Mondays at 10:00 AM ET. Meeting
@@ -9,7 +9,7 @@ increased visibility.
 * Presentation scheduled for the CDM Workgroup on May 7th to introduce the
 Sub-Group and its goals.
 
-## Landscape Assessment
+## 2. Landscape Assessment
 #### Activities
 * Invite representatives from cohorts with experience using the CDM for survey data to share
 their knowledge and challenges.
@@ -22,7 +22,7 @@ standards, tools, and best practices.
 identified development priorities (vocabulary, standards, tools, best practices) to be shared
 with the OHDSI community.
 
-## Development and Testing
+## 3. Development and Testing
 #### Activities
 * Develop concrete use cases and showcase the value proposition for integrating survey data
 into the CDM using the Breast Cancer Risk Prediction Project (BCRPP) and California Teachers
@@ -34,7 +34,7 @@ mapping tools.
 * Additionally, develop compelling value propositions to encourage the OHDSI community to
 contribute to the Subgroup or map their own survey data to the CDM.
 
-## Find and Apply for Future Support
+## 4. Find and Apply for Future Support
 #### Actions
 * Reach out to participant cohort organizations, OHDSI and elsewhere for funding and
 individuals to continue the development of CDM survey mapping resources.
