@@ -12,7 +12,3 @@ transform survey questions and responses into the CDM format.
 This, in turn, will empower researchers to conduct more robust
 analyses across diverse datasets, ultimately leading to richer
 insights and improved health outcomes.
-
-## OKR Video
-
-[OKR 2024 Video](https://www.youtube.com/watch?v=lwdfatEyTXU)
