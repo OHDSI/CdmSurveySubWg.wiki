@@ -348,7 +348,7 @@ Agenda:
       - Data processing section
 
 
-## [08/19/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240624_100327-Meeting%20Recording.mp4?csf=1&web=1&e=15fcP7)
+## 08/19/2024
 Agenda: 
 - Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP Common Data Model”
   - Objective: federated research related to COVID-19
