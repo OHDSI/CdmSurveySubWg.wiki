@@ -9,7 +9,7 @@ Action Items:
 - Z
 
 
-## [02/05/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group%20Kick-off-20240205_100329-Meeting%20Recording.mp4?csf=1&web=1&e=tPpdlz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 02/05/2024
 Agenda: 
 - Introductions
   - Brandy Mapes - Vanderbilt University Medical Center – Research Director, All of Us
@@ -55,7 +55,7 @@ Action Items:
   - Location pending a reply from Clair.
 
 
-## [03/04/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group%20Kick-off-20240304_100612-Meeting%20Recording.mp4?csf=1&web=1&e=k0JMQv&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 03/04/2024
 Agenda: 
 - Defining a Quorum
   - Gerlanc proposes a simple majority for quorum (>50% of members) due to the group meeting twice a month
@@ -91,7 +91,7 @@ Additional Notes
 - Google Gemini was used to assist with minutes.
 
 
-## [03/18/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group%20Kick-off-20240318_100417-Meeting%20Recording.mp4?csf=1&web=1&e=pfLXsW&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 03/18/2024
 Agenda: 
 - Updates
   - Have not received link from OHDSI yet for GitHub Repo
@@ -143,7 +143,7 @@ References posted in chat
 - CRPD AURUM - https://pubmed.ncbi.nlm.nih.gov/38046363/ 
 
 
-## [04/15/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240415_100700-Meeting%20Recording.mp4?csf=1&web=1&e=ea8w1A&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 04/15/2024
 Agenda: 
 - Updates
   - We have a GitHub site, https://github.com/OHDSI/CdmSurveySubWg
@@ -156,11 +156,11 @@ Agenda:
   - Review of Mission Statement and OKRs
 
 
-## [04/29/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240429_100851-Meeting%20Recording.mp4?csf=1&web=1&e=Baco06&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 04/29/2024
 No recorded agenda.
 
 
-## [06/24/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240624_100327-Meeting%20Recording.mp4?csf=1&web=1&e=15fcP7)
+## 06/24/2024
 Agenda: 
 - Introduction
   - Soyoun Moon – Summer fellow, helping with minutes, agenda, and setting up wiki
@@ -229,7 +229,7 @@ General Notes
   - Instrument, questionnaire, inventory, assessment, screening tools, self-reported (could be through interviews)
 
 
-## [07/08/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240624_100327-Meeting%20Recording.mp4?csf=1&web=1&e=15fcP7)
+## 07/08/2024
 Agenda: 
 - Introductions
 - Upcoming Speakers
@@ -283,7 +283,7 @@ Agenda:
     - Summary scores
 
 
-## [07/29/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240624_100327-Meeting%20Recording.mp4?csf=1&web=1&e=15fcP7)
+## 07/29/2024
 Agenda: 
 - Upcoming Speakers
   - Vaclav Papez – Aug. 19 - UKbiobank
@@ -332,7 +332,7 @@ Agenda:
     - Summary scores
 
 
-## [08/05/2024](https://nih-my.sharepoint.com/:v:/r/personal/gerlancnm_nih_gov/Documents/Recordings/CDM%20Survey%20Working%20Group-20240624_100327-Meeting%20Recording.mp4?csf=1&web=1&e=15fcP7)
+## 08/05/2024
 Agenda: 
 - Upcoming Speakers
   - Vaclav Papez – Aug. 19 - UKbiobank
