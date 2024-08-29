@@ -1,5 +1,5 @@
 ## 08/19/2024
-### Agenda
+### Agenda:
 Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP Common Data Model”
  - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
  - Objective: federated research related to COVID-19
