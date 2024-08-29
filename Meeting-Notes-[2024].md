@@ -41,6 +41,8 @@ Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP 
      - Insufficient number of OMOP measurement attributes
      - Explicitly captured negation and data missingness
      - Historical medical events are considered outside the observation period
+
+
 **Questions:**
  - Is any of the work/code reusable for other projects or cohorts, or was everything bespoke?
    - Yes, code for transformation is publicly available on GitHub
