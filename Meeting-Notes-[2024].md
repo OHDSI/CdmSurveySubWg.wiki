@@ -4,7 +4,7 @@ Agenda:
   - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
   - Objective: federated research related to COVID-19
   - UK Biobank: population level, longitudinal research study (500k patients ranging 40-69 years) across England, Scotland, Wales
-o	Collects baseline phenotypic data, EHR (primary and hospital care), Cancer registry, National death registry, COVID-19 measurements, Imaging data, Genotypic data
+     - Collects baseline phenotypic data, EHR (primary and hospital care), Cancer registry, National death registry, COVID-19 measurements, Imaging data, Genotypic data
   - Current challenges:
     - Wide format of baseline data
     - Proprietary baseline data codings
