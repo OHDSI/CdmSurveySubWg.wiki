@@ -72,7 +72,7 @@ Continued Discussion of Landscape Survey Content
      - Data processing section
 
 ## 07/29/2024
-** Agenda: **
+**Agenda:**
 
 Today's Speaker
  - Oleg Zhuk - Entity-Attribute-Value model data handling in OMOP CDM
