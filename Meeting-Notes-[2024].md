@@ -1,5 +1,5 @@
 ## 08/19/2024
-### Agenda:
+**Agenda:**
 Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP Common Data Model”
  - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
  - Objective: federated research related to COVID-19
@@ -41,7 +41,7 @@ Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP 
      - Insufficient number of OMOP measurement attributes
      - Explicitly captured negation and data missingness
      - Historical medical events are considered outside the observation period
-### Questions:
+**Questions:**
  - Is any of the work/code reusable for other projects or cohorts, or was everything bespoke?
    - Yes, code for transformation is publicly available on GitHub
    - However, lot of the work is specific to UKB so not generalized code, but bits can be adopted
