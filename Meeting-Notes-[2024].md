@@ -43,7 +43,6 @@ Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP 
      - Explicitly captured negation and data missingness
      - Historical medical events are considered outside the observation period
 
-
 **Questions:**
  - Is any of the work/code reusable for other projects or cohorts, or was everything bespoke?
    - Yes, code for transformation is publicly available on GitHub
@@ -56,67 +55,69 @@ Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP 
    - Would want to create an automatic or semi-automatic pipeline
 
 ## 08/05/2024
-Agenda: 
-- Upcoming Speakers
-  - Vaclav Papez – Aug. 19 - UKbiobank
-  - Other invitations
-- Continued Discussion of Landscape Survey Content
-  - New points of discussion
-    - Where in the survey life cycle has been completed: If a survey is being assessed multiple times, this may influence whether the data is public
-    - Are they still actively analyzing data?
-    - Challenges with proprietary software
-      - Challenges with open source software integration configuration
-      - Administrative vs execution challenges
-    - Data software question
-      - Data processing section
+**Agenda: **
+
+Upcoming Speakers
+ - Vaclav Papez – Aug. 19 - UKbiobank
+ - Other invitations
+
+Continued Discussion of Landscape Survey Content
+ - New points of discussion
+   - Where in the survey life cycle has been completed: If a survey is being assessed multiple times, this may influence whether the data is public
+   - Are they still actively analyzing data?
+   - Challenges with proprietary software
+     - Challenges with open source software integration configuration
+     - Administrative vs execution challenges
+   - Data software question
+     - Data processing section
 
 ## 07/29/2024
-Agenda: 
-- Upcoming Speakers
-  - Vaclav Papez – Aug. 19 - UKbiobank
-  - Other invitations
-- Today's Speaker
-  - Oleg Zhuk - Entity-Attribute-Value model data handling in OMOP CDM
-    - Issue: survey vocabularies are heterogenous in structure, standard OMOP codes are often misused
-    - UK Biobank – Question  answers  ‘precoordinated pair’ (non-standard)  events
-    - Add one field (value_source_concept_id) into two tables (observation, measurement)
+**Agenda: **
+
+Today's Speaker
+ - Oleg Zhuk - Entity-Attribute-Value model data handling in OMOP CDM
+  - Issue: survey vocabularies are heterogenous in structure, standard OMOP codes are often misused
+   - UK Biobank
+      -Question & answers ‘precoordinated pair’ 
+      -(non-standard)  events
+   - Add one field (value_source_concept_id) into two tables (observation, measurement)
     - Align definition of the CDM fields with the mapping practice and expectations
     - In the future, survey data can be modeled through the non-standard concepts
-    - Questions and discussion:
-      - Benefits and logic of mapping to non-standard versus working within standard concepts: standard concepts violate vocabulary principle of “unique standard concepts” – for each clinical entity there is only one concept representing it
-      - What defines standard vs. non-standard concepts: drugs are mostly standard, measurements follow LOINC/SNOMED codes, surveys can’t be mapped to another survey (can’t standardize survey to survey, need to map to conditions, measurements, observations from existing codes)
-        - Some codes in survey are non-standard and unmappable (no suitable target)
-        - Zhuk - Will not create standards for every non-standard (will only create ‘meaningful’ standards)
-- Landscape Survey Content - Continued
-  - Need to define what is considered a survey
-  - Instrument, questionnaire, inventory, assessment, screening tools, self-reported (could be through interviews)
-  - Name 
-  - Institution
-  - Country
-  - Role
-  - Links to documentation (Code, GitHub) data dictionary
-  - Details about survey
-    - Whether existing or created survey
-    - Population or individual level
-    - For interview-based assessments, who administers the instrument
-    - If using a preexisting tool/survey, any modifications made
-    - Which version used with OMOP
-    - Reassessments, Cadence 
-    - Estimate of number of responses
-    - Link to survey info 
-    - Method of capture
-    - Challenges with proprietary software if used
-    - Is the data public?
-    - Survey language(s)
-    - Experience or satisfaction type surveys that aren’t linked to individual data, population level, no linkage to patient ID
-  - Details about data and processing
-    - How is metadata stored/represented
-    - Structure of data, tabular, JSON
-    - Database
-    - Creation of extension tables or vocabulary, use of additional standardized vocabularies (outside of OMOP’s)
-    - Use cases for mapping to OMOP
-    - What tools, software packages, best practices/methods were developed to map to OMOP
-    - Summary scores
+  - Questions and discussion:
+   - Benefits and logic of mapping to non-standard versus working within standard concepts: standard concepts violate vocabulary principle of “unique standard concepts” – for each clinical entity there is only one concept representing it
+   - What defines standard vs. non-standard concepts: drugs are mostly standard, measurements follow LOINC/SNOMED codes, surveys can’t be mapped to another survey (can’t standardize survey to survey, need to map to conditions, measurements, observations from existing codes)
+     - Some codes in survey are non-standard and unmappable (no suitable target)
+     - Zhuk - Will not create standards for every non-standard (will only create ‘meaningful’ standards)
+Landscape Survey Content - Continued
+ - Need to define what is considered a survey
+ - Instrument, questionnaire, inventory, assessment, screening tools, self-reported (could be through interviews)
+ - Name 
+ - Institution
+ - Country
+ - Role
+ - Links to documentation (Code, GitHub) data dictionary
+ - Details about survey
+  - Whether existing or created survey
+  - Population or individual level
+  - For interview-based assessments, who administers the instrument
+  - If using a preexisting tool/survey, any modifications made
+  - Which version used with OMOP
+  - Reassessments, Cadence 
+  - Estimate of number of responses
+  - Link to survey info 
+  - Method of capture
+  - Challenges with proprietary software if used
+  - Is the data public?
+  - Survey language(s)
+  - Experience or satisfaction type surveys that aren’t linked to individual data, population level, no linkage to patient ID
+- Details about data and processing
+  - How is metadata stored/represented
+  - Structure of data, tabular, JSON
+  - Database
+  - Creation of extension tables or vocabulary, use of additional standardized vocabularies (outside of OMOP’s)
+  - Use cases for mapping to OMOP
+  - What tools, software packages, best practices/methods were developed to map to OMOP
+  - Summary scores
 
 ## 07/08/2024
 Agenda: 
