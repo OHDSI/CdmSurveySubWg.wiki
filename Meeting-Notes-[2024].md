@@ -1,56 +1,55 @@
 ## 08/19/2024
-Agenda: 
-- Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP Common Data Model”
-  - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
-  - Objective: federated research related to COVID-19
-  - UK Biobank: population level, longitudinal research study (500k patients ranging 40-69 years) across England, Scotland, Wales
-     - Collects baseline phenotypic data, EHR (primary and hospital care), Cancer registry, National death registry, COVID-19 measurements, Imaging data, Genotypic data
-  - Current challenges:
-    - Wide format of baseline data
-    - Proprietary baseline data codings
-    - Diverse coding systems for HER
-    - Diverse recording practice from different regional data providers
-    - No existing mappings for some vocabularies
-  - Survey data experience with baseline data (recorded using a bespoke coding system developed by UKB):
-    - Participant current and past self-reported illnesses, medications, and procedures
-    - Detailed socio-demographics and lifestyle data
-    - Biospecimen, biomarkers
-    - Anthropometric measurements
-  - Mapping methods for baseline data:
-    - Numeric fields
-      - Concept/event mapping
-      - Unit mapping
-    - Boolean fields
-      - Concept mapping when True
-    - Discrete fields
-      - Concept mapping
-      - Value mapping
-    - Had to create bespoke mapping for continuous, discrete, unit data types 
-  - Baseline data processing – syntactic mapping
-      - Source to stem_table to CDM
-    - Wide to long format
-  - Data fields annotated by OMOP Concept ID using the UK biobank Athena vocabulary
-    - No mapping from nonstandard UK Biobank fields to standard SNOMED concepts  custom mapping tables (USAGI)
-    - All semantically unmapped fields were transformed into the OMOP Observation domain with a Concept ID ‘0’ and the original field ID as the source value 
-  - Results of baseline mapping
-    - Not a lot of coverage for mapped used terms but a lot of coverage for mapped events
-  - Challenges of questionnaire data in the CDM
-    - Significant amount of preprocessing and consolidation across multiple fields
-      - Many vocabularies and mapping tables
-      - Each type of data required different mapping approaches
-      - Insufficient number of OMOP measurement attributes
-      - Explicitly captured negation and data missingness
-      - Historical medical events are considered outside the observation period
-- Questions:
-  - Is any of the work/code reusable for other projects or cohorts, or was everything bespoke?
-    - Yes, code for transformation is publicly available on GitHub
-    - However, lot of the work is specific to UKB so not generalized code, but bits can be adopted
-  - Do you think UBK benefitted from brining in an organization like The Hyve to help with the mapping? Do you think it would have been possible to do entirely in-house?
-    - Depends on the expertise of the team members
-  - What would you do differently if you had the chance?
-    - Would do validation slightly different
-    - Approach wasn’t always the most effective one
-    - Would want to create an automatic or semi-automatic pipeline
+### Today's Speaker - Vaclav Papez: “Transformation of the UK Biobank to the OMOP Common Data Model”
+ - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
+ - Objective: federated research related to COVID-19
+ - UK Biobank: population level, longitudinal research study (500k patients ranging 40-69 years) across England, Scotland, Wales
+ - Collects baseline phenotypic data, EHR (primary and hospital care), Cancer registry, National death registry, COVID-19 measurements, Imaging data, Genotypic data
+ - Current challenges:
+   - Wide format of baseline data
+   - Proprietary baseline data codings
+   - Diverse coding systems for HER
+   - Diverse recording practice from different regional data providers
+   - No existing mappings for some vocabularies
+ - Survey data experience with baseline data (recorded using a bespoke coding system developed by UKB):
+   - Participant current and past self-reported illnesses, medications, and procedures
+   - Detailed socio-demographics and lifestyle data
+   - Biospecimen, biomarkers
+   - Anthropometric measurements
+ - Mapping methods for baseline data:
+   - Numeric fields
+     - Concept/event mapping
+     - Unit mapping
+   - Boolean fields
+     - Concept mapping when True
+   - Discrete fields
+     - Concept mapping
+     - Value mapping
+   - Had to create bespoke mapping for continuous, discrete, unit data types 
+ - Baseline data processing – syntactic mapping
+   - Source to stem_table to CDM
+   - Wide to long format
+ - Data fields annotated by OMOP Concept ID using the UK biobank Athena vocabulary
+   - No mapping from nonstandard UK Biobank fields to standard SNOMED concepts  custom mapping tables (USAGI)
+   - All semantically unmapped fields were transformed into the OMOP Observation domain with a Concept ID ‘0’ and the original field ID as the source value 
+- Results of baseline mapping
+ - Not a lot of coverage for mapped used terms but a lot of coverage for mapped events
+ - Challenges of questionnaire data in the CDM
+   - Significant amount of preprocessing and consolidation across multiple fields
+     - Many vocabularies and mapping tables
+     - Each type of data required different mapping approaches
+     - Insufficient number of OMOP measurement attributes
+     - Explicitly captured negation and data missingness
+     - Historical medical events are considered outside the observation period
+### Questions:
+ - Is any of the work/code reusable for other projects or cohorts, or was everything bespoke?
+   - Yes, code for transformation is publicly available on GitHub
+   - However, lot of the work is specific to UKB so not generalized code, but bits can be adopted
+ - Do you think UBK benefitted from brining in an organization like The Hyve to help with the mapping? Do you think it would have been possible to do entirely in-house?
+   - Depends on the expertise of the team members
+ - What would you do differently if you had the chance?
+   - Would do validation slightly different
+   - Approach wasn’t always the most effective one
+   - Would want to create an automatic or semi-automatic pipeline
 
 ## 08/05/2024
 Agenda: 
