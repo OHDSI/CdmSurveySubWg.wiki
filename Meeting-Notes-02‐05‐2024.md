@@ -19,12 +19,12 @@
  - Magda Meir - United Kingdom National Health Services – Head of Data Engineering for Our Future Health
  - Katie O'Brien - National Institute of Environmental Health Sciences - Sister Study, Connect questionnaires, Premenopausal Breast Cancer Collaborative, OC3
 - **Status:** Variable presentation forwarded & linked below. Reviewed other survey work. 
- - [Meeting Recording for CDM Variable Presentation] (https://ohdsiorg.sharepoint.com/sites/Workgroup-CommonDataModel/Shared%20Documents/General/Recordings/CDM%20WG%20Meetings%202022%20-%20First%20Tuesday-20240206_100315-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view)
+ - [Meeting Recording for CDM Variable Presentation](https://ohdsiorg.sharepoint.com/sites/Workgroup-CommonDataModel/Shared%20Documents/General/Recordings/CDM%20WG%20Meetings%202022%20-%20First%20Tuesday-20240206_100315-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view)
  - Other Survey Work
    - Nicole: We are the first group to create an extension table & make mapping widely available in OMOP. 
    - Brandy: All of Us Review & Discussion
-     - [All of Us Vocabulary] (https://athena.ohdsi.org/search-terms/terms?domain=Observation&vocabulary=PPI&page=1&pageSize=15&query=)
-     - [All of Us Data Collection & Standardization Methods] (https://support.researchallofus.org/hc/en-us/articles/6085114880148-Introduction-to-All-of-Us-Survey-Collection-and-Data-Transformation-Methods)
+     - [All of Us Vocabulary](https://athena.ohdsi.org/search-terms/terms?domain=Observation&vocabulary=PPI&page=1&pageSize=15&query=)
+     - [All of Us Data Collection & Standardization Methods](https://support.researchallofus.org/hc/en-us/articles/6085114880148-Introduction-to-All-of-Us-Survey-Collection-and-Data-Transformation-Methods)
      - Of note, UK Biobank also has a vocabulary with OMOP
 - **Objectives & Key Results (OKRs):** 
  - Define use cases for mapping survey data to OMOP and using survey data with EHR.
