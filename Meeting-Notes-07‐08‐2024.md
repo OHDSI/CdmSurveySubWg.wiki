@@ -22,7 +22,7 @@
    - Questions & Discussion
        - Linking patient healthcare data with healthcare survey is limited by regulations
        - SHEP in OMOP form could be useful because EHR data could be combined for additional investigation
--**Landscape Survey Content, continued**
+**Landscape Survey Content, continued**
    - [Past Discussion](Meeting-Notes-06%E2%80%9024%E2%80%902024)
    - Links to documentation would minimize burden on participants and make the work easier to reuse, adhering to FAIR principles
 
