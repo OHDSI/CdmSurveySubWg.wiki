@@ -1,8 +1,7 @@
 **Date:** 07-29-2024 
-
 **Attendees:** Thomas Ahearn, Nicole Gerlanc, Kai Yin Ho, Tamara Litwin, Brandy Mapes, Soyoun Moon, Katie O'Brien
-
 **Speaker:** Oleg Zhuk
+---
 
 ## Agenda
 1. Entity Attribute Value Model Data in Handling OMOP CDM, Oleg Zhuk
