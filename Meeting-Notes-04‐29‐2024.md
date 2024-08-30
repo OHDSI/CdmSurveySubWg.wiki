@@ -27,4 +27,4 @@
     - User support hub
     - Help desk
     - Researcher outreach (live demos, workshops, etc.)
- - Custom OMOP vocabulary
+  - Custom OMOP vocabulary
