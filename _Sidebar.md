@@ -12,4 +12,4 @@
   - [03-18-2024](Meeting-Notes-03%E2%80%9018%E2%80%902024)
   - [03-04-2024](Meeting-Notes-03%E2%80%9004%E2%80%902024)
   - [02-05-2024](Meeting-Notes-02%E2%80%9005%E2%80%902024)
-- [Objectives and Key Results 2024](Objectives-and-Key-Results-2024)
+- [Objectives and Key Results 2024](https://github.com/OHDSI/CdmSurveySubWg.wiki.git)
