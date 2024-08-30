@@ -4,7 +4,8 @@
 
 ## Agenda
 1. Introductions
-2. Topic 2
+2. Status
+3. Objectives & Key Results
 
 ## Discussion
 - **Introductions:** 
