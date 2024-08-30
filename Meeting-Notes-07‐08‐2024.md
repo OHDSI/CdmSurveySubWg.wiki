@@ -3,6 +3,7 @@
 **Attendees:** Montse Garcia Closas, Nicole Gerlanc, Julia Lanoue, Brandy Mapes
 
 **Speaker:** Hayden Spence 
+
 ---
 
 ## Agenda
