@@ -10,7 +10,7 @@
 1. Transformation of the UK Biobank to the OMOP Common Data Model, Vaclav Papez
 
 ## Discussion
-- **Transformation of the UK Biobank to the OMOP Common Data Model, Vaclav Papez:** Summary of discussion.
+- **Transformation of the UK Biobank to the OMOP Common Data Model, Vaclav Papez:**
   - [Paper Link]([10.1093/jamia/ocac203](https://doi.org/10.1093/jamia/ocac203))
   - Objective: Federated research related to COVID-19.
   - UK Biobank Description
