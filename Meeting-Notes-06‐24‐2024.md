@@ -1,5 +1,7 @@
 **Date:** 06-24-2024
+
 **Attendees:** Nicole Gerlanc, James Lacey, Soyoun Moon, Katie O'Brien
+
 ---
 
 ## Agenda
