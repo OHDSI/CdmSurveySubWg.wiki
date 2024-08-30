@@ -9,7 +9,7 @@
 
 ## Discussion
 - **Defining a Quorum:** Simple majority (>50% of group members) was decided upon due to the group meeting twice per month.
-- **OKRs** Discussed broad goals & more specific objectives.
+- **OKRs:** Discussed broad goals & more specific objectives.
   - Need for mission statement to define group's long term goals
   - Potential Objectives
       - Define the end result for mapping survey data to OMOP
