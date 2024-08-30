@@ -14,7 +14,7 @@
 - **Updates:**
   - OKRs were presented to the CDM Workgroup on May 7 and the OHDSI community on June 7. No suggestions were made.
   - Wiki updates are upcoming
-- **Upcoming Speakers:"**
+- **Upcoming Speakers:**
   - Quorum required for speakers
   - July 9: Hayden Spence, research consultant (Chiron Cohort)
   - TBD: Oleg Zhuk
