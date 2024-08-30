@@ -25,4 +25,4 @@
 
 ## Action Items
 - [ ] Invitation to UK Biobank - Montse
-- [ ] Follow up with Nutrition Precision Institue - Responsible Person
+- [ ] Follow up with Nutrition Precision Institue - Brandy
