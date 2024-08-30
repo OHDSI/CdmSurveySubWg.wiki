@@ -1,6 +1,6 @@
 **Date:** 02-05-2024
 
-**Attendees:** Thomas Ahearn, Michael Cook, Montse Garcia Closas, Julia Lanoue, Tamara Litwin, Nicole Gerlanc, Magda Meier, Brandy Mapes, Katie O'Brien
+**Attendees:** Thomas Ahearn, Michael Cook, Montse Garcia Closas, Nicole Gerlanc, Tamara Litwin,  Magda Meier, Brandy Mapes, Katie O'Brien
 
 ## Agenda
 1. Introductions
