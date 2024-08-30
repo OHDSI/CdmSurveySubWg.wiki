@@ -1,5 +1,7 @@
 **Date:** 07-08-2024
+
 **Attendees:** Montse Garcia Closas, Nicole Gerlanc, Julia Lanoue, Brandy Mapes
+
 **Speaker:** Hayden Spence 
 ---
 
