@@ -2,6 +2,8 @@
 
 **Attendees:** Nicole Gerlanc, James Lacey, Soyoun Moon, Katie O'Brien
 
+[Meeting Link](https://youtu.be/0olkBp2C1N8)
+
 ---
 
 ## Agenda
