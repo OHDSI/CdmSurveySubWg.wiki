@@ -4,6 +4,8 @@
 
 **Speaker:** Vaclav Papez
 
+[Link to Recorded Meeting](https://youtu.be/G83OUnYqt0o)
+
 ---
 
 ## Agenda
