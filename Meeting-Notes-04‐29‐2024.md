@@ -2,6 +2,8 @@
 
 **Attendees:** Thomas Ahearn, Montse Garcia Closas, Nicole Gerlanc, Kai Yin Ho, Brandy Mapes
 
+[Meeting Link](https://youtu.be/lqVRyIwpqZ4)
+
 ---
 
 ## Agenda
