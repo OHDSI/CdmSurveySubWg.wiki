@@ -2,6 +2,7 @@
 
 **Attendees:** Nicole Gerlanc, James Lacey, Julia Lanoue, Tamara Litwin, Soyoun Moon, Tetiana Orlova
 
+[Meeting Link](https://youtu.be/DrfC6TgEgM4)
 ---
 
 ## Agenda
