@@ -30,4 +30,4 @@
 
 ## Action Items
 - [ ] Invitation to UK Biobank - Montse
-- [ ] Follow up with Nutrition Precision Institue - Brandy
+- [ ] Follow up with Nutrition Precision Institute - Brandy
