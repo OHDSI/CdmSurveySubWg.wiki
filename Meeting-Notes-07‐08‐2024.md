@@ -5,6 +5,7 @@
 **Speaker:** Hayden Spence 
 
 [Link to Recorded Meeting](https://youtu.be/j_e0oX1Eduk)
+
 ---
 
 ## Agenda
