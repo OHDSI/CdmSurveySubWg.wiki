@@ -2,7 +2,7 @@
 
 **Attendees:** Thomas Ahearn, Michael Cook, Montse Garcia Closas, Nicole Gerlanc, James Lacey, Tamara Litwin, Brandy Mapes, Magda Meier, Katie O'Brien
 
-[Meeting Link](https://youtu.be/xTTzwQxR6n0)
+[Meeting Recording](https://youtu.be/xTTzwQxR6n0)
 
 ---
 ## Agenda
