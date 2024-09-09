@@ -4,7 +4,7 @@
 
 **Speaker:** Oleg Zhuk
 
-[Meeting Link](https://youtu.be/Axi-ddr1U6o)
+[Meeting Recording](https://youtu.be/Axi-ddr1U6o)
 
 ---
 
