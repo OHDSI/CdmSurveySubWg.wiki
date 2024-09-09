@@ -23,5 +23,5 @@
            - Standard concepts violate the vocabulary principe of "unique standard concepts"
        - Examples of standard vs. non-standard concepts
            - Most drugs are standard
-           - Zhuk state he only creates meaningful standard concepts, meaning he does not create standard concepts for every non-standard concept
+           - Zhuk stated he only creates meaningful standard concepts, meaning he does not create standard concepts for every non-standard concept
 - **Landscape Survey, continued:** ([Past Discussion](Meeting-Notes-06%E2%80%9024%E2%80%902024))
