@@ -35,6 +35,10 @@
       - Method of capture (e.g. RedCap, Qualtrics, Survey Monkey)
       - Challenges with proprietary software, if appliable
       - Survey languages, (if applicable)[https://forums.ohdsi.org/t/dealing-with-multiple-races-and-other-exceptions/20091]
+      - Is there complex skip logic? (Typically not)
+      - What is the person's role?
+           - Goal to get multiple people working on the same survey to reply
+      - Is the survey anonymous? In other words, is the survey meant to be individual or population level?
   - Details about data & processing
       - Storing of metadata
       - Structure (tabular, JSON)
