@@ -21,12 +21,23 @@
       - Participants located across England, Scotland, Wales
   - Data Collection Types & Sources
       - Baseline phenotypic data
+          - 8000 data fields, most of which uses proprietary dictionaries without mappings to other vocabularies
+          - prioritized 500 data fields based on working group recommendations and clinician interest
+          - 5 people within Papez's group worked on this project and they did outsource some of the work
+          - implementation was smooth; code is publicly available on GitHub. However, much of the code is specific to UK Biobank so may not be easily reusable
       - Electronic health records (EHR) from primary care centers & hospitals
           - Imaging data
       - Cancer registry
       - National death registry
       - Genotypic data, including biomarkers
       - Sociodemographic & lifestyle data
+      - Mapping details
+           - Mapped numerical values to appropriate units
+           - For Boolean variables, only mapped True responses to a concept ID. Ignored false values
+           - For discrete fields, mapped to concept & value
+           - Mapped dates & demographic details directly to OMOP CDM
+           - Tested mapping using synthetic data
+           - Did not achieve full coverage, but stopped mapping at a sufficient level (as determined by their team) as further mapping would have been very resource intensive
   - Current Challenges
       - Wide format of baseline data
       - Proprietary baseline data codings
@@ -56,4 +67,5 @@
    - Questions
        - Code for transformation is available on GitHub; however, much of the work is not generalizable because it was developed specifically for UK Biobank
        - If given the chance to do this again, Papez would use an automatic or semi-automatic pipeline for validation
+       - If participant responses to the same question change over time, Papez would use most recent answer if it made logical sense
  
