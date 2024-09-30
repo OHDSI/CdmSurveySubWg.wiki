@@ -48,10 +48,10 @@
     - Group will test survey prior to us sending it out to others
 
 ## To Dos
-[] Send out drafted survey questions - Nicole
-[] Review survey questions & return suggestions to Nicole - all, by end of next week
-[] Create draft survey - Nicole & Leila
-[] Test draft survey - all
+-[ ] Send out drafted survey questions - Nicole
+-[ ] Review survey questions & return suggestions to Nicole - all, by end of next week
+-[ ] Create draft survey - Nicole & Leila
+-[ ] Test draft survey - all
 
 
 
