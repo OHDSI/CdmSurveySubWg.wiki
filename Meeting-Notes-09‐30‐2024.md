@@ -2,7 +2,7 @@
 
 **Attendees:** Thomas Ahearn, Montse Garcia-Closas, Nicole Gerlanc, James Lacey, Tamara Litwin, Brandy Mapes, Leila Orszag
 
-[Meeting Recording](link)
+[Meeting Recording](https://youtu.be/pVkBwX_1V5A)
 
 ---
 
