@@ -9,19 +9,25 @@
 ## Agenda
 1. Introductions
 2. Landscape Survey, cont.
-3. 
 
 ## Discussion
 - **Introductions**
    - Vinh Tran, Survey Scientist @ 23&Me
    - Yangmei Li, Senior Data Scientist @ UK Biobank
-- **Landscape Survey Content, continued**
+- **Landscape Survey, continued**
    - [Current Survey Draft](https://nih.app.box.com/file/1661559724757)
+   - Where should we be sending/putting the survey out, once it is completed?
+       - Wiki
+       - Community Call
+       - OHDSI Weekly Newsletter
+       - NCI Cohort Consortium 
+   - Analyses 
+       - Free text
+       - Tag as we get them, once we see the scope we can change our minds. 
+
 ## To Dos
-- [ ]
-- [ ] 
-- [ ]
-- [ ] 
+- [ ] Create & send out survey draft - Nicole & Leila
+- [ ] Complete survey - all
 
 
 
