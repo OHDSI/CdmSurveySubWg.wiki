@@ -2,7 +2,7 @@
 
 **Attendees:** Queenie Ho, Montse Garcia-Closas, Nicole Gerlanc, Brandon Jernigan, James Lacey, Tamara Litwin, Yangmei Li, Brandy Mapes, Katie O'Brien, Leila Orszag, Vinh Tran
 
-[Meeting Recording]()
+[Meeting Recording](https://www.youtube.com/watch?v=s_OuRbGUeN8)
 
 ---
 
