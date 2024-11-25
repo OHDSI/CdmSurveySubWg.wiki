@@ -2,7 +2,7 @@
 
 **Attendees:** Eddy Frankenberger, Montse Garcia-Closas, Nicole Gerlanc, Yangmei Li, Tamara Litwin, Julia Lanoue, Brandy Mapes, Katie O'Brien, Leila Orszag, Hayden Spence
 
-[Meeting Recording]()
+[Meeting Recording](https://youtu.be/BHe0xTZOyZk)
 
 ---
 
