@@ -2,7 +2,7 @@
 
 **Attendees:** Thomas Ahearn, Eddy Frankenberger, Nicole Gerlanc, Julia Lanoue, Yangmei Li, Tamara Litwin, Brandy Mapes, Leila Orszag, Piper Ranallo
 
-[Meeting Recording]()
+[Meeting Recording](https://youtu.be/Jpf_jnchGMM)
 
 ---
 
