@@ -1,6 +1,6 @@
 **Date:** 01-06-2025
 
-**Attendees:** 
+**Attendees:** Thomas Ahearn, Eddy Frankenberger, Nicole Gerlanc, Julia Lanoue, Yangmei Li, Tamara Litwin, Brandy Mapes, Leila Orszag, Piper Ranallo
 
 [Meeting Recording]()
 
@@ -13,12 +13,17 @@
 
 ## Discussion
 - **Introductions**
-   - Eddy Frankenberger, OMOP Consultant, now part of Connect Coordinating Center
+   - Piper Ranallo, part of OHDSI psychiatry working group. Experience with psychometric assessments.
 - **Landscape Survey, continued**
    - [Current Survey Draft](https://nih.app.box.com/file/1661559724757)
-   - Will be announced tomorrow by Nicole on community call
+   - Not a lot of new responses, even though it was promoted on OHDSI call
+   - Got feedback from one of the vocabulary working groups, who wants to speak to us vs. filling out the survey (Andrew Williams)
+   - Considering keeping the survey open for a few more weeks
+   - Plan to send via list serves
+   - 
 - **Next Steps**
-   - Plan to meet 12/9 if Jeya is available to discuss EpiHarmony. If not, push next meeting to the new year.
+   - Reschedule Jan 20 meeting due to MLK day
+   - Jeya will speak about AI at next meeting
 
 ## To Dos
 - [ ] 
