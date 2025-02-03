@@ -1,8 +1,10 @@
 # Wiki Sidebar
 
 - [Home](Home)
-- 2024 Meeting Notes
+- 2025 Meeting Notes
+  - [02-03-2025](Meeting-Notes-012E2%80%9003%E2%80%902025)
   - [01-06-2025](Meeting-Notes-01%E2%80%9006%E2%80%902025)
+- 2024 Meeting Notes
   - [11-25-2024](Meeting-Notes-11%E2%80%9025%E2%80%902024)
   - [10-28-2024](Meeting-Notes-10%E2%80%9028%E2%80%902024)
   - [09-30-2024](Meeting-Notes-09%E2%80%9030%E2%80%902024)
