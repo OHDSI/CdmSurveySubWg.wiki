@@ -2,7 +2,7 @@
 
 **Attendees:** Thomas Ahearn, Benjamin Berk, Montse Garcia-Closas, John Gresh, Brandon Jernigan, Jim Lacey, Julia Lanoue, Yangmei Li, Tamara Litwin, Brandy Mapes, Katie O'Brien, Leila Orszag, Piper Ranallo
 
-[Meeting Recording]()
+[Meeting Recording](https://youtu.be/da4oqmwqK1o)
 
 ---
 
