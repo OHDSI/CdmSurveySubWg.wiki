@@ -21,4 +21,4 @@
 - [Objectives and Key Results 2024](Objectives-and-Key-Results-%5B2024%5D)
 - [2025 CDM Survey Subgroup OKRs.pptx](https://github.com/user-attachments/files/19030358/2025.CDM.Survey.Subgroup.OKRs.pptx)
 - [CDM Landscape Survey Responses](CDM-Landscape-Survey-Responses)
-- [Objectives and Key Results 2025](Objectives-and-Key-Results-%5B2025%5D)
+- [Objectives and Key Results 2025](Objectives-and-Key-Results-2025)
