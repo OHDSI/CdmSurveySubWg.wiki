@@ -2,7 +2,7 @@
 
 **Attendees:** Diane Corey, Eddy Frankenberger, Nicole Gerlanc, Masha Khitrun, James Lacey Jr, Tamara Litwin, Xuelu Liu
 
-[Meeting Recording]()
+[Meeting Recording](https://youtu.be/0KdLUhSlUxI)
 
 ---
 
