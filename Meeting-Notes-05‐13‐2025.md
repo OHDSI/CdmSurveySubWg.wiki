@@ -40,9 +40,9 @@
   - Subject matter expertise to help inform (cohort consortium, etc.)
 
 Action Items
-[]See if Sasha can present on mapping question-answer pairs (Nicole)
-[]Plan for sharing out information about standard vs. non-standard vocabulary as it relates to survey data (Nicole)
-[]Reach out to Ester Janssen & Ruud Selles about their survey work (Nicole)
-[]Look into past presentation from UKBB (Nicole)
-[]Invite Piper to finish presenting on her group's work (Nicole)
-[]Review own surveys for use cases (All)
+[] See if Sasha can present on mapping question-answer pairs (Nicole)
+[] Plan for sharing out information about standard vs. non-standard vocabulary as it relates to survey data (Nicole)
+[] Reach out to Ester Janssen & Ruud Selles about their survey work (Nicole)
+[] Look into past presentation from UKBB (Nicole)
+[] Invite Piper to finish presenting on her group's work (Nicole)
+[] Review own surveys for use cases (All)
