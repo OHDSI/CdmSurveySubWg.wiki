@@ -2,7 +2,7 @@
 
 **Attendees:** Tom Ahearn, Diane Corey, Nicole Gerlanc, Julia Lanoue, Tamara Litwin, Katie O'Brien, Christian Reich
 
-[Meeting Recording](https://youtu.be/0KdLUhSlUxI)
+[Meeting Recording](https://youtu.be/g_NmOjPW-0M)
 
 ---
 
