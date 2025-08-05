@@ -9,12 +9,12 @@
 
 ## Agenda
 
-- 1. Introduction of new attendees 
-- 2. Landscape assessment relaunch - [https://forms.gle/f18ufspAFT3jSYrk6](https://forms.gle/f18ufspAFT3jSYrk6)
-- 3. Introduction to the 2025 Vocabularyathon (Alexander Davydov) - **[https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936](https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936)**
-- 4. Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong)
-- 5. Other topics for the CDM Survey Sub-group workshop
-- 6. Proposal to move meeting to 10:00 am
+1. Introduction of new attendees 
+2. Landscape assessment relaunch - [https://forms.gle/f18ufspAFT3jSYrk6](https://forms.gle/f18ufspAFT3jSYrk6)
+3. Introduction to the 2025 Vocabularyathon (Alexander Davydov) - **[https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936](https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936)**
+4. Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong)
+5. Other topics for the CDM Survey Sub-group workshop
+6. Proposal to move meeting to 10:00 am
 
 ## Discussion
 
