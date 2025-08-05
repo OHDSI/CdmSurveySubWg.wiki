@@ -18,14 +18,14 @@
 
 ## Discussion
 
-**1. Introduction of new attendees **
+**1. Introduction of new attendees**
 
 - Stephanie Hong - Joined faculty at Johns Hopkins, working on data transformation pipelines (NC3, claims data like CMS, and now surveys through AI-READI, as well as the FIRE resource data). Stephanie will be sharing custom projects they're using to map the data. 
 
 **2. Landscape assessment relaunch - [https://forms.gle/f18ufspAFT3jSYrk6](https://forms.gle/f18ufspAFT3jSYrk6)**
 
 - We want to get follow up information about what people have done or are doing so we can create a resource of githubs, etc., that are available for surveys to date and go from there. We want a true assessment of the work that's out there and want to share what you've accomplished with ETLs. Please fill out the survey and send it to colleagues who may be working on surveys and OMOP as well, or are interested in doing so. 
-- **Introduction to the 2025 Vocabularyathon (Alexander Davydov) **
+- **Introduction to the 2025 Vocabularyathon (Alexander Davydov)**
   - **[https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936](https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936)**
     - Over time, the vocabulary system has acquired problems, represented in the iceberg. What if we sit together and run a Vocabularyathon to chip away at the problems at the Global Symposium this year?
     - Alexander outlines the format for the Vocabularyathon -- we don't expect the problems to be solved on site -- "Many will require substantial follow-up effort, but we aim to produce shared understanding and direction to start up long-term collaboration within these groups."
