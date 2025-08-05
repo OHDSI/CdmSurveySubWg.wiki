@@ -25,7 +25,8 @@
 **2. Landscape assessment relaunch - [https://forms.gle/f18ufspAFT3jSYrk6](https://forms.gle/f18ufspAFT3jSYrk6)**
 
 - We want to get follow up information about what people have done or are doing so we can create a resource of githubs, etc., that are available for surveys to date and go from there. We want a true assessment of the work that's out there and want to share what you've accomplished with ETLs. Please fill out the survey and send it to colleagues who may be working on surveys and OMOP as well, or are interested in doing so. 
-- **Introduction to the 2025 Vocabularyathon (Alexander Davydov)**
+
+**3. Introduction to the 2025 Vocabularyathon (Alexander Davydov)**
   - **[https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936](https://forums.ohdsi.org/t/vocabularyathon-2025-chipping-away-at-the-bummock/23936)**
     - Over time, the vocabulary system has acquired problems, represented in the iceberg. What if we sit together and run a Vocabularyathon to chip away at the problems at the Global Symposium this year?
     - Alexander outlines the format for the Vocabularyathon -- we don't expect the problems to be solved on site -- "Many will require substantial follow-up effort, but we aim to produce shared understanding and direction to start up long-term collaboration within these groups."
@@ -35,7 +36,8 @@
       - Join the Vocabulary WG session this Sunday at the European OHDSI Symposium in Hasselt.
       - We’ll discuss this initiative live and start organizing further actions.
   - A limited number of us are going to the symposium, but we'd like to spend time on our September meetings fleshing out our concerns, etc. to get represented when we meet in person at the Symposium. We expect to have the problem statement formulated so we can hit the ground running at the in-person meeting. 
-- **Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong, if available)**
+
+**4. Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong, if available)**
   - Slides: 
   - Supported by the NIH Bridge2AI Common Fund, AI-READI is generating an ethnically sourced and comprehensive dataset from 4,000 participants on T2DM. 
   - Data collection used 47 custom designed survey instruments to capture a broad spectrum of information. Each survey question and answr option were standardizd to fit externally managed standard terminology allowing for consistent, interoperable data representations in 5.3.1 OMOP. Surveys were collected in REDCap. 
@@ -48,7 +50,7 @@
       -  analysts need to know whether a question was answered (even if negative) and not missing data/don't know. In order for the statistician to do that, does it need to be in OMOP? Should those analyses happen outside of OMOP? Is there a use case for doing it inside OMOP? 
       - Use case: question-answer pairs for pooling across surveys, not just facts
       - Knowing what standard surveys people are already mapping to would be helpful 
-- **Other topics for the CDM Survey Sub-group workshop**
+**5. Other topics for the CDM Survey Sub-group workshop**
   - Established topics: 
     - Mapping question-answer pairs vs. facts and use cases for these
       - "Preserving the information with question-answer pairs is more flexible and future-proof" - Tamara
@@ -57,7 +59,7 @@
   - Proposed topics: 
     - Problems with moving local mapping to standardized mapping -- what if multiple local mappings have slightly different versions of the same question/answer pairs? 
       - Is this a similar problem to mapping EHRs across countries? 
-- **Proposal to move meeting to 10:00 am**
+**6. Proposal to move meeting to 10:00 am**
   - Most people are in agreement with this -- Nicole will ask those not on today's call. 
 
 Action Items
