@@ -59,6 +59,7 @@
   - Proposed topics: 
     - Problems with moving local mapping to standardized mapping -- what if multiple local mappings have slightly different versions of the same question/answer pairs? 
       - Is this a similar problem to mapping EHRs across countries? 
+
 **6. Proposal to move meeting to 10:00 am**
   - Most people are in agreement with this -- Nicole will ask those not on today's call. 
 
