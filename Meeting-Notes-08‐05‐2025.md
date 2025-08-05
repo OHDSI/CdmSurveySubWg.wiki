@@ -50,6 +50,7 @@
       -  analysts need to know whether a question was answered (even if negative) and not missing data/don't know. In order for the statistician to do that, does it need to be in OMOP? Should those analyses happen outside of OMOP? Is there a use case for doing it inside OMOP? 
       - Use case: question-answer pairs for pooling across surveys, not just facts
       - Knowing what standard surveys people are already mapping to would be helpful 
+
 **5. Other topics for the CDM Survey Sub-group workshop**
   - Established topics: 
     - Mapping question-answer pairs vs. facts and use cases for these
