@@ -2,7 +2,7 @@
 
 **Attendees:** Michelle Hudson, Diane Corey, Akexander Davydov, Yangmei Li, Tamara Litwin, Nicole Gerlanc, Masha Khitrun, James Lacey Jr, John Gresh, Vlad Korsik, phone number, Stephanie Hong, Julie Lanoue, Katie O'Brien, 
 
-[Meeting Recording](tbd)
+[Meeting Recording](https://youtu.be/jloi0vap0Xo)
 
 
 - - -
