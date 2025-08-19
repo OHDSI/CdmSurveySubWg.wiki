@@ -22,16 +22,16 @@
 
 - No new attendees
 
-**2. Update from Stephanie Hong on the AI-READI concept mapping **
+**2. Update from Stephanie Hong on the AI-READI concept mapping**
 
 - Stephanie recapped her presentation from last week and we introduced the availability of a Google Sheet detailing the mapping (source and target) used to transfer questionnaire items from RedCap to OMOP:
 
 
-* While we’re filling out the separate tabs of the OHDSI’s required template, we’ve consolidated our mappings into one spreadsheet for your ease of review. Here’s what’s included:
-> * Column E is the original survey question or response option concept
-> * Columns F to S include information on the custom concept we’ve created
-> * Columns U to AC include information on existing related OMOP concepts, including SSSOM metadata with SKOS categorizations on the type of relationship and confidence level of the relationship
-> * Column AE - please leave your feedback here 
+While we’re filling out the separate tabs of the OHDSI’s required template, we’ve consolidated our mappings into one spreadsheet for your ease of review. Here’s what’s included:
+- Column E is the original survey question or response option concept
+- Columns F to S include information on the custom concept we’ve created
+- Columns U to AC include information on existing related OMOP concepts, including SSSOM metadata with SKOS categorizations on the type of relationship and confidence level of the relationship
+- * Column AE - please leave your feedback here 
 
 
 Feel free to leave comments in column AE: [RedCap Custom Codes](https://docs.google.com/spreadsheets/d/1q3-HjiRqLolnzYFazWYQoDSVhiNMzf7SnVaBhNhJb2U/edit?gid=533261455#gid=533261455)
