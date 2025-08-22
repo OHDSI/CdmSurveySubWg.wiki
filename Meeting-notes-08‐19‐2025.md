@@ -2,7 +2,7 @@
 
 **Attendees:** Tamara Litwin, Alexander Davydov, Diane Corey, Renske Los, John Gresh, Piper Ranallo, Montse Garcia-Cross, Stephanie Hong, Michelle Hudson
 
-[Meeting Recording](link)
+[Meeting Recording](https://youtu.be/4ZZuU66gmVk)
 
 
 - - -
