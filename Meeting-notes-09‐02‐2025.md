@@ -1,6 +1,7 @@
 **Date:** ﻿Tue, Sept 2
 
 **Attendees:** Nicole Gerlanc, Craig Mayer, Michelle Hudson, John Gresh, Renske Los, Katie O'Brien, Diane Corey
+
 [Meeting Recording]()
 
 
