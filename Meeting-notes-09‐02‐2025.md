@@ -18,7 +18,7 @@
 
 **1. Introduction of new attendees**
 
-- No new attendees
+- Craig Mayer: Works with NLM on All of Us surveys and UK Bio Bank with OMOP data, interested in the intersection between surveys and electronic health records. 
 
 **2. Piper Ranallo presentation**
 
