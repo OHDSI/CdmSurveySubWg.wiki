@@ -2,7 +2,7 @@
 
 **Attendees:** Nicole Gerlanc, Craig Mayer, Michelle Hudson, John Gresh, Renske Los, Katie O'Brien, Diane Corey, Piper Ranallo
 
-[Meeting Recording]()
+[Meeting Recording](https://youtu.be/3I-sqW4Jtx8)
 
 
 - - -
