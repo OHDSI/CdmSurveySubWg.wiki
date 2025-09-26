@@ -1,5 +1,7 @@
 **Date:** 2025-07-22
+
 **Attendees:** Michelle Hudson, Renske Los, John Gresh, Laura Verbeij, Diane Corey, Nicole Gerlanc, AF Markus, Alexander Daydov, Tamara Litwin, Katie O'Brien, Masha Khitrun, Sofia Bazakou, Vlad Korsik, Alexander Davydov, Anna Ostropolets
+
 **Recording:** https://www.youtube.com/watch?v=mu8YG657l8I
 ---
 
