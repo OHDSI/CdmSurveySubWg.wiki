@@ -1,6 +1,7 @@
 # Wiki Sidebar
 
 - [Home](Home)
+- [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
 - 2025 Meeting Notes
   - [09-16-2025](Meeting-Notes-09%E2%80%9016%E2%80%902025)
   - [09-02-2025](Meeting-Notes-09%E2%80%9002%E2%80%902025)
