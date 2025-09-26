@@ -19,6 +19,7 @@
 - [Meeting notes, September 16 2025 continued discussion](https://github.com/OHDSI/CdmSurveySubWg/wiki/Meeting-Notes-09%E2%80%9016%E2%80%902025) and recording: https://www.youtube.com/watch?v=RIYY4QpkzZ4
 
 ## Landscape Survey Results
+- Both a summary of mapped surveys and full responses to the CDM Landscape Survey are available on the [CDM Landscape Survey page](https://github.com/OHDSI/CdmSurveySubWg/wiki/CDM-Landscape-Survey-%E2%80%90-Summary-and-Responses)
 
 
 
