@@ -1,14 +1,18 @@
 # Background
 ## Recent presentations to the working group
 
-### OHDSI Vocabulary Team
+### OHDSI Vocabulary Team: EAV Data Handling in OMOP CDM 
+- (July 22 2025)
+- Recording: https://www.youtube.com/watch?v=mu8YG657l8I
 
-https://www.youtube.com/watch?v=mu8YG657l8I
-
-### Stephanie Hong
-#### Slides
-#### Video
-#### Links
+### Stephanie Hong: Introduction to AI-READI Survey Data Element Custom Concept 
+- (August 5, 2025)
+- Recording: https://youtu.be/jloi0vap0Xo?si=akbhXxqW4y_VFAnp&t=917 
+- [Meeting notes](https://github.com/OHDSI/CdmSurveySubWg/wiki/Meeting-Notes-08%E2%80%9005%E2%80%902025)
+- [AI-READI Overview](https://github.com/AI-READI/DataElementMaps/tree/main/redCapDataDictionaryWithExtension)
+- [Survey Instruments](https://github.com/AI-READI/DataElementMaps/wiki/Survey-Instruments)
+- [Map Survey Instruments to Standard Terminology](https://github.com/AI-READI/DataElementMaps/wiki/Map-Survey-Instruments-to-Standard-Terminology)
+- [AI-READI value-set mapping table Explained](https://github.com/AI-READI/DataElementMaps/wiki/AI%E2%80%90READI-Survey-Data-Element-Mapping-Table-Guide)
 
 ### Piper Ranallo
 #### Video
