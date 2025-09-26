@@ -1,0 +1,36 @@
+# Background
+## Recent presentations to the working group
+
+### OHDSI Vocabulary Team
+
+https://www.youtube.com/watch?v=mu8YG657l8I
+
+### Stephanie Hong
+#### Slides
+#### Video
+#### Links
+
+### Piper Ranallo
+#### Video
+
+## Landscape Survey Results
+
+
+
+# Global Symposium Meetings
+
+## [Vocabulathon](https://forums.ohdsi.org/t/vocabulathon-2025-chipping-away-at-the-bummock/23936)
+### Suggested/recurring topics/outcomes
+- Mapping of facts vs. mapping of question answer pairs
+- How to represent negative responses
+- How to capture laterality and temporality in questions
+- How to link questions to questionnaires and vice-versa
+- How to encode the scale (and direction) of answer options
+- Leave the symposium with a concrete, actionable plan for moving forward with the work of getting assessment-related content added to standard terminology (LOINC/SNOMED-CT) and/or OMOP extension
+
+## Workshop Information
+### Suggested topics/outcomes
+- Ensure that the OHDSI Psychiatry and Survey WG are aligned and working synergistically
+- Tools
+     - Discuss the types of analyses we want to do on survey/PROMs (patient reported outcome measures) data and whether OHDSI tools allow us to answer these questions -- are there any tools that need to be adapted or newly developed?
+     - Which tools can be used successfully on the survey data, and what needs to be altered in the tools to make them suitable for this type of data? having a clear goal of the tooling may shed light on the mapping conventions that are needed. 
