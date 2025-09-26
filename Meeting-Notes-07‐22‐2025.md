@@ -1,15 +1,12 @@
-**Date:** YYYY-MM-DD  
-**Attendees:** Name 1, Name 2, Name 3  
+**Date:** 2025-07-22
+**Attendees:** Michelle Hudson, Renske Los, John Gresh, Laura Verbeij, Diane Corey, Nicole Gerlanc, AF Markus, Alexander Daydov, Tamara Litwin, Katie O'Brien, Masha Khitrun, Sofia Bazakou, Vlad Korsik, Alexander Davydov, Anna Ostropolets
+**Recording:** https://www.youtube.com/watch?v=mu8YG657l8I
 ---
 
 ## Agenda
-1. Topic 1
-2. Topic 2
+1. EAV Data Handling in OMOP CDM
 
 ## Discussion
-- **Topic 1:** Summary of discussion.
-- **Topic 2:** Summary of discussion.
+- **EAV Data Handling in OMOP CDM:** 
+     - The Vocabulary Team gave an overview of vocabulary principles of OMOP, contrasting it with other vocabularies.
 
-## Action Items
-- [ ] Action Item 1 - Responsible Person
-- [ ] Action Item 2 - Responsible Person
