@@ -37,7 +37,7 @@
       - We’ll discuss this initiative live and start organizing further actions.
   - A limited number of us are going to the symposium, but we'd like to spend time on our September meetings fleshing out our concerns, etc. to get represented when we meet in person at the Symposium. We expect to have the problem statement formulated so we can hit the ground running at the in-person meeting. 
 
-**4. Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong, if available)**
+**4. Introduction to AI-READI Survey Data Element Custom Concept (Stephanie Hong)**
   - Slides: 
   - Supported by the NIH Bridge2AI Common Fund, AI-READI is generating an ethnically sourced and comprehensive dataset from 4,000 participants on T2DM. 
   - Data collection used 47 custom designed survey instruments to capture a broad spectrum of information. Each survey question and answr option were standardizd to fit externally managed standard terminology allowing for consistent, interoperable data representations in 5.3.1 OMOP. Surveys were collected in REDCap. 
