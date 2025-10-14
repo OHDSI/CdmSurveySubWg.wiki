@@ -1,4 +1,9 @@
 # Background
+
+## 2025 Global Symposium Poster
+
+### [Mapping Survey Data to OMOP:  The Current State and Available Resources](https://www.ohdsi.org/2025showcase-120/)
+
 ## Recent presentations to the working group
 
 ### OHDSI Vocabulary Team: EAV Data Handling in OMOP CDM, July 22 2025
