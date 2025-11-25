@@ -10,6 +10,7 @@ CDM Wiki: https://github.com/OHDSI/CdmSurveySubWg/wiki
 1. Updates from Global Symposium
 2. Updates from SNOMED (Piper Ranallo)
 3. Survey Definition work
+4. New Member Introductions
 
 ## Discussion
 **Updates from Global Symposium:**
@@ -32,6 +33,8 @@ CDM Wiki: https://github.com/OHDSI/CdmSurveySubWg/wiki
 - Brainstorming notes from the Symposium for this are being worked on. 
 - Piper discussed the draft of a paper on standardized assessment instruments.
 
+**New Members:**
+- Xuelu (Jeff) Liu is a project leader at Dana Farber Cancer Institute working on data management & strategy 
 
 
 ## Action Items
