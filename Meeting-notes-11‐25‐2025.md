@@ -4,6 +4,7 @@
 
 CDM Wiki: https://github.com/OHDSI/CdmSurveySubWg/wiki
 
+Recording: https://youtu.be/dovlrhSQMic
 ---
 
 ## Agenda
