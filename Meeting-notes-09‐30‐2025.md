@@ -2,6 +2,8 @@
 
 **Attendees:** Michelle Hudson, Diane Corey, Nicole Gerlanc, Piper Renallo, Alexander Davydov
 
+Recording: https://youtu.be/SVlvoM-gEGk 
+
 ---
 
 ## Agenda
