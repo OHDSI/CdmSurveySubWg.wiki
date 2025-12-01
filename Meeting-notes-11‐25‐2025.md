@@ -3,6 +3,7 @@
 **Attendees:** Nicole Gerlanc, Michelle Hudson, Alexander Davydov, Diane Corey, Tamara Litwin, Ben Hamlin, Piper Ranallo, Xuelu Liu
 
 CDM Wiki: https://github.com/OHDSI/CdmSurveySubWg/wiki
+
 Recording: https://youtu.be/dovlrhSQMic
 
 ---
