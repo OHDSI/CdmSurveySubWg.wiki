@@ -35,3 +35,8 @@
 - [Objectives and Key Results 2024](Objectives-and-Key-Results-%5B2024%5D)
 - [2025 CDM Survey Subgroup OKRs.pptx](https://github.com/user-attachments/files/19030358/2025.CDM.Survey.Subgroup.OKRs.pptx)
 - [CDM Landscape Survey Summary and Responses](CDM-Landscape-Survey-%E2%80%90-Summary-and-Responses)
+- [Documents from the 2025 Global Symposium] 
+[120-Gerlanc-Brief-Mapping Survey Data to OMOP.docx](https://github.com/user-attachments/files/23914782/120-Gerlanc-Brief-Mapping.Survey.Data.to.OMOP.docx)
+[Brainstorming 100825.docx](https://github.com/user-attachments/files/23914783/Brainstorming.100825.docx)
+[Discussion Points_093025.pdf](https://github.com/user-attachments/files/23914798/Discussion.Points_093025.pdf)
+[Gerlanc-Poster_091825.pdf](https://github.com/user-attachments/files/23914804/Gerlanc-Poster_091825.pdf)
