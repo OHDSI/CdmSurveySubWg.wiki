@@ -48,7 +48,7 @@ Diane Corey presented a [use case on FARS](https://github.com/OHDSI/CdmSurveySub
 
 **Priorities for 2026**
 
-Nicole presented three AI-distilled [priorities]() for the group:
+Nicole presented three [2026 priorities]() for the group:
 
 1.  **Define Foundational Standards** for survey representation (e.g., conventions for facts vs. triplets, metadata capture).
 2.  **Deal with Vocabulary Issues** (standardization, methodology for working with LOINC/SNOMED).
