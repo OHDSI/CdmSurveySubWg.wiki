@@ -17,7 +17,7 @@
 
 **Introduction and Use Case Survey Checklist**
 
-Nicole Gerlanc began the meeting by emphasizing the goal of using specific use cases to drive the development of https://github.com/OHDSI/CdmSurveySubWg/wiki/Diane-Corey-OMOP-mapping-use-case) of necessary information derived from use cases:
+Nicole Gerlanc began the meeting by emphasizing the goal of using specific use cases to drive the development of [Use Case Survey Checklist]() of necessary information derived from use cases:
 
 *   **Instrument Type:** Custom, standardized/validated (not psychometrically scored), or psychometrically validated (relying on scores).
 *   **Mapping Type:** Facts, question-answer pairs, or triplets (question applied to a condition/procedure/intervention, and the answer).
@@ -28,7 +28,7 @@ Ben Hamlin inquired if the group planned to offer guidance on transitioning away
 
 **Use Case Review: Fredericks Ataxia Rating Scale (FARS)** 
 
-Diane Corey presented the [FARS](), a copyrighted, validated COA (Clinical Outcome Assessment), which was her group's initial OMOP mapping project, performed with Odysseus.
+Diane Corey presented a [use case on FARS](https://github.com/OHDSI/CdmSurveySubWg/wiki/Diane-Corey-OMOP-mapping-use-case), a copyrighted, validated COA (Clinical Outcome Assessment), which was her group's initial OMOP mapping project, performed with Odysseus.
 
 *   **Mapping Strategy:** They used LOINC for some questions and answers, but a large portion required custom concepts. They utilized a panel to ensure all concepts were grouped as originating from the same survey.
 *   **Vocabulary Integration:** After the initial OMOP mapping, Odysseus submitted CDISC control terminology into OMOP vocabularies.
