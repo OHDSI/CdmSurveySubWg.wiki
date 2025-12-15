@@ -2,6 +2,7 @@
 
 **Attendees:** Michelle Hudson, Alexander Davydov, Ben Hamlin, Diane Corey, Nicole Gerlanc, Tamara Litwin, Craig Mayer, Katie O'Brien, Piper Ranallo, Yangmei Li, Stephanie Hong, Xuelu Liu, Katie O'Brien
 
+[Recording](https://www.youtube.com/watch?v=1ZWC7olwih8)
 ---
 
 ## Agenda
