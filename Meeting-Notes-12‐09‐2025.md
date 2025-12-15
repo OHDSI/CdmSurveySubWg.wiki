@@ -17,7 +17,7 @@
 
 **Introduction and Use Case Survey Checklist**
 
-Nicole Gerlanc began the meeting by emphasizing the goal of using specific use cases to drive the development of [Use Case Survey Checklist]() of necessary information derived from use cases:
+Nicole Gerlanc began the meeting by emphasizing the goal of using specific use cases to drive the development of [Use Case Survey Checklist](https://github.com/OHDSI/CdmSurveySubWg/wiki/Use-Case-Survey-Checklist) of necessary information derived from use cases:
 
 *   **Instrument Type:** Custom, standardized/validated (not psychometrically scored), or psychometrically validated (relying on scores).
 *   **Mapping Type:** Facts, question-answer pairs, or triplets (question applied to a condition/procedure/intervention, and the answer).
