@@ -2,6 +2,8 @@
 
 - [Home](Home)
 - [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
+- 2026 Meeting Notes
+  - [01-06-2026](Meeting-notes-01%E2%80%9006%E2%80%902026)
 - 2025 Meeting Notes
   - [12-09-2025](Meeting-notes-12%E2%80%9009%E2%80%902025)
   - [11-25-2025](Meeting-notes-11%E2%80%9025%E2%80%902025)
