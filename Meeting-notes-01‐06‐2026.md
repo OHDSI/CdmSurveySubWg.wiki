@@ -1,6 +1,6 @@
-**Date:** 2026-01-06
+## Date: 2026-01-06
 
-*Attendees:* 
+## Attendees: 
 Michelle Hudson, Alexander Davydov, Diane Corey, Ela Najafi, Nicole Gerlanc, Montse Garcia-Closas, Katie O'Brien, Piper Ranallo, Craig Mayer, Renske Los
 ---
 
