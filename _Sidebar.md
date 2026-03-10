@@ -1,6 +1,7 @@
 # Wiki Sidebar
 
 - [Home](Home)
+- [2026 Objectives and Key Results](2026-objectives-and-key-results)
 - [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
 - 2026 Meeting Notes
   - [2026-02-17](2026%E2%80%9002%E2%80%9017)
