@@ -2,6 +2,7 @@
 
 - **Date:** ﻿2026-03-31﻿ 
 - **Attendees:** Michelle Hudson, Piper Ranallo, Renske Los, Craig Mayer, Montse Garcia-Closas, Ben Hamlin, Anne Leopold, Alexander Davydov
+- **Recording:** [https://youtu.be/tdtHfeJJ4f4](https://youtu.be/tdtHfeJJ4f4)
 - **Agenda**
   - Survey mapping best practices proposal
   - Upcoming OHDSI meetings and collaborations
