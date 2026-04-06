@@ -1,0 +1,25 @@
+**CDM Meeting ﻿2026-03-31﻿** 
+
+- **Date:** ﻿2026-03-31﻿ 
+- **Attendees:** Michelle Hudson, Piper Ranallo, Renske Los, Craig Mayer, Montse Garcia-Closas, Ben Hamlin, Anne Leopold, Alexander Davydov
+- **Agenda**
+  - Survey mapping best practices proposal
+  - Upcoming OHDSI meetings and collaborations
+  - Community engagement and data structure
+- **Discussion**
+  - **Survey Mapping and Data Structure**
+    - The group reviewed the **survey mapping best practices proposal**. 
+    - Alexander Davydov provided a walkthrough of the mapping problem; the group noted that while helpful, the complexity of mapping survey data remains "overwhelming".
+    - There is a significant discussion regarding the need for a **dedicated table for surveys** to accommodate the unique needs of **psychometrically validated instruments**. 
+    - Ben Hamlin raised concerns that such a change might not be adopted by the community due to the **breaking changes** it would cause in existing OHDSI tooling.
+  - **Community Feedback and Use Cases**
+    - The group discussed the need to understand how the OHDSI community currently analyzes survey and psychometric data, such as **PROMs** (Patient-Reported Outcome Measures). 
+    - Participants observed that while researchers are using these instruments, existing symposium abstracts often lack technical detail on the underlying terminologies or methodologies used.
+    - The subgroup plans to issue a **call to the community** during upcoming community calls to identify how people are currently handling this data and, more importantly, to identify **gaps**—what researchers are currently *unable* to do because the proper model does not yet exist.
+  - **Upcoming Collaborations and Conferences**
+    - The group is working to finalize a collaborative meeting with the **Psychiatry working group**.
+    - Planning for the **OHDSI European Symposium in Rotterdam** continues; Renske Los confirmed attendance, while Nicole Gerlanc’s attendance is pending travel arrangements. Ben Hamlin noted he will not be attending.
+- **Action items**
+  - **Subgroup:** Prepare a set of questions for a **community call** to gather feedback on survey data usage and identified structural gaps.
+  - **Piper Ranallo:** Coordinate with Nicole Gerlanc to finalize the scheduling of the collaborative meeting with the **Psychiatry working group**.
+  - **Nicole Gerlanc:** Review the meeting's progress upon her return to help organize the next steps for the mapping proposal.
