@@ -4,7 +4,7 @@
 - [2026 Objectives and Key Results](2026-objectives-and-key-results)
 - [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
 - 2026 Meeting Notes
-  _ [2026-10-27]()
+  - [2026-10-27]()
   - [2026-10-13](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9013)
   - [2026-09-29](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9009%E2%80%9029)
   - [2026-09-15](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9009%E2%80%9015)
