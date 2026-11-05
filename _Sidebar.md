@@ -2,7 +2,6 @@
 
 - [Home](Home)
 - [2026 Objectives and Key Results](2026-objectives-and-key-results)
-
 - 2026 Meeting Notes
   - [2026-10-27](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9027)
   - [2026-10-13](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9013)
