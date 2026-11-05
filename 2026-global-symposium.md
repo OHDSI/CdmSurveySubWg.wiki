@@ -1,7 +1,6 @@
 # CDM Survey Sub-group Meeting Notes: OHDSI Global Symposium Workshop
 
 * **Date:** 2026-10-22
-* **Time:** 1:00 PM (Duration: 4h 00m)
 * **Location:** OHDSI Global Symposium 2026 Workshop
 * **Attendees:** Nicole Gerlanc, Stephanie Hong, Renske Los, Aniek Markus, Alexander Davydov, Piper Ranallo, Michelle Hudson, Eric Williams, Craig Mayer, Mario Lawes, Cynthia Sung, Sofia Bazakou, Ela Najafi, Robert Miller, Shawn Dolley, and Global Symposium Workshop Participants
 * **Recording:** https://youtu.be/iFRY7X0GVMg
