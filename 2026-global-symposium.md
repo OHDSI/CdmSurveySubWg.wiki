@@ -4,7 +4,7 @@
 * **Time:** 1:00 PM (Duration: 4h 00m)
 * **Location:** OHDSI Global Symposium 2026 Workshop
 * **Attendees:** Nicole Gerlanc, Stephanie Hong, Renske Los, Aniek Markus, Alexander Davydov, Piper Ranallo, Michelle Hudson, Eric Williams, Craig Mayer, Mario Lawes, Cynthia Sung, Sofia Bazakou, Ela Najafi, Robert Miller, Shawn Dolley, and Global Symposium Workshop Participants
-* **Recording:** link
+* **Recording:** https://youtu.be/iFRY7X0GVMg
 
 
 Slides: [OHDSI Global CDM survey WG october 2026.pdf](https://github.com/user-attachments/files/34444999/OHDSI.Global.CDM.survey.WG.october.2026.pdf)
