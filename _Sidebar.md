@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [2026 Objectives and Key Results](2026-objectives-and-key-results)
-- [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
+
 - 2026 Meeting Notes
   - [2026-10-27](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9027)
   - [2026-10-13](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9013)
@@ -54,6 +54,7 @@
 - [2025 CDM Survey Subgroup OKRs.pptx](https://github.com/user-attachments/files/19030358/2025.CDM.Survey.Subgroup.OKRs.pptx)
 - [CDM Landscape Survey Summary and Responses](CDM-Landscape-Survey-%E2%80%90-Summary-and-Responses)
 - Documents from the 2025 Global Symposium
+  - [Background Information for 2025 Global Symposium Meetings](global-symposium-2025-problem-space)
   - [120-Gerlanc-Brief-Mapping Survey Data to OMOP.docx](https://github.com/user-attachments/files/23914782/120-Gerlanc-Brief-Mapping.Survey.Data.to.OMOP.docx)
   - [Brainstorming 100825.docx](https://github.com/user-attachments/files/23914783/Brainstorming.100825.docx)
   - [Discussion Points_093025.pdf](https://github.com/user-attachments/files/23914798/Discussion.Points_093025.pdf)
