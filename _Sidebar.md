@@ -4,7 +4,7 @@
 - [2026 Objectives and Key Results](2026-objectives-and-key-results)
 - [2026 Global Symposium Meeting](2026-global-symposium)
 - 2026 Meeting Notes
-  - https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9011%E2%80%9010
+  - [2026-11-10](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9011%E2%80%9010)
   - [2026-10-27](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9027)
   - [2026-10-13](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9010%E2%80%9013)
   - [2026-09-29](https://github.com/OHDSI/CdmSurveySubWg/wiki/2026%E2%80%9009%E2%80%9029)
